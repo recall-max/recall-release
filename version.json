@@ -1,12 +1,12 @@
 {
   "app": "recall",
-  "version": "1.0.5",
+  "version": "1.0.7",
   "min_supported": "1.0.1",
-  "url": "https://github.com/recall-max/recall-release/releases/download/v1.0.5/recall.exe",
+  "url": "https://github.com/recall-max/recall-release/releases/download/v1.0.7/recall.exe",
   "page": "https://github.com/recall-max/recall-release/releases/latest",
-  "sha256": "3f8ea0128bae7f0aa2f2a72e50e90a0884e0339e6ee87ae6de882feb8caad1d3",
-  "size": 69824687,
-  "released": "2026-09-29",
-  "notes": "· 다이어리: 다음 일정이 동명이인을 잘못 잡던 문제 수정",
-  "sig": "pLne23dj5JUnfZhFD2HvDsHrMTiJQyHGB9Sv2Q0iY1eA3LR1+MWC71yo2jTFppA9Qsj0CR+VSgAJ4DsPZVCQCw=="
+  "sha256": "aed3c074994cda956e547a6c44fe4b4204c730ee33a44187c5fc978cc91653f5",
+  "size": 77412018,
+  "released": "2026-10-22",
+  "notes": "· 다이어리: 완료 시각에 날짜 표시\n· 다이어리: 매월 반복되는 고정 일정 추가\n· 다이어리: 다른 날짜로 넘기기에서 시간 지정, 과거 날짜 선택 가능\n· 다이어리: 여러 줄 선택 후 한 번에 넘기기",
+  "sig": "gmJHy/DcypJxMjNaqqAxyMzY2DD3H4NlWuwkswo+KwY3V83hll0ivtXRV8O+L0reVMAlg3CW+xLJpsBfRpHhAg=="
 }
