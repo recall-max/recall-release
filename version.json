@@ -1,12 +1,12 @@
 {
   "app": "recall",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "min_supported": "1.0.1",
-  "url": "https://github.com/recall-max/recall-release/releases/download/v1.0.8/recall.exe",
+  "url": "https://github.com/recall-max/recall-release/releases/download/v1.0.9/recall.exe",
   "page": "https://github.com/recall-max/recall-release/releases/latest",
-  "sha256": "03299e6048da26398732dbb3edb6647f875806ae3fb420ed42d35550f80a0b5b",
-  "size": 77413239,
-  "released": "2026-10-23",
-  "notes": "· 다이어리: 고정 일정에 매주 요일 반복 추가 (요일 여러 개 선택 가능)",
-  "sig": "VuqcU4FoLToBxVdDoN6K3OvdMnDexjH2s/w4xPNR2Rd1PJ5tNkvz2vckCFYG03ipafBOh/uU/Zl59nrAkuWmAQ=="
+  "sha256": "e01a72678df18fd2c7417f70d47b4195b6ffd3ef2b0912171cac3fa3d2553523",
+  "size": 77561678,
+  "released": "2026-12-17",
+  "notes": "· 리콜: 보험레진 급여 연령 확대(만 5~13세, 2027-01 시행) 반영 — 13세 보험레진 → 14세 보험레진",
+  "sig": "ttCn+Ka3ulSdBrseoqw12DhLYHltOUnkLckNz/U/t9xGKVH5WpnNBSbL+FwyZZRT6IzwjmLw9Az+6doUwH4WDg=="
 }
